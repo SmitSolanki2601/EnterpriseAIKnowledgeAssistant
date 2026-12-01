@@ -1,0 +1,50 @@
+@EnterpriseAIKnowledgeAssistant_HostAddress = http://localhost:5285
+
+GET {{EnterpriseAIKnowledgeAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+### POST Chat API
+# Test POST /api/Chat - sends a prompt to your CCahtController (POST)
+POST {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Chat
+Content-Type: application/json
+
+ "What is Caching"
+
+
+###
+
+### POST Process Mock Document
+POST {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Document/process-mock
+Accept: application/json
+
+###
+
+### Semantic Search
+POST {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Document/search2
+Content-Type: application/json
+
+"What is the typical duration of the initial introductory phase for new hires?"
+
+###
+
+### Semantic Search using Supabase pgvector
+POST {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Document/search
+Content-Type: application/json
+
+"What is the typical duration of the initial introductory phase for new hires?"
+
+###
+
+### Ask Document - RAG
+POST {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Document/ask
+Content-Type: application/json
+
+"How many unpaid leaves ?"
+
+###
+
+GET {{EnterpriseAIKnowledgeAssistant_HostAddress}}/api/Document/db-test
+
+###

@@ -1,0 +1,9 @@
+Employees are entitled to 12 days of annual paid leave every year.
+
+Employees can work remotely up to two days per week with manager approval.
+
+All employees must change their passwords every 90 days.
+
+New employees have a probation period of six months.
+
+Production deployments require approval from the engineering manager.
