@@ -198,7 +198,7 @@ Ensure the database table and its vector column are created with a schema compat
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-github-username>/EnterpriseAIKnowledgeAssistant.git
+git clone https://github.com/SmitSolanki2601/EnterpriseAIKnowledgeAssistant.git
 cd EnterpriseAIKnowledgeAssistant
 ```
 
